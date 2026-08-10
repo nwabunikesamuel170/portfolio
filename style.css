@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-image: url(./bg_image.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-filter: blur(20deg);
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+}
+header {
+  display: flex;
+  padding: 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+header ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+}
+header ul li {
+  margin-left: 60px;
+}
+header a {
+  color: white;
+  text-decoration: none;
+}
+header ul li a {
+  font-size: 18px;
+  font-weight: 400;
+}
+#hero-section {
+  margin: 50px 0;
+  padding: 50px 40px;
+  color: white;
+}
+.hero-section-heading {
+  font-size: 70px;
+}
+.heading-red-text {
+  color: orangered;
+}
+#hero-section p {
+  max-width: 50%;
+}
+.box {
+  padding: 10px;
+}
+.box1 {
+  background-color: orangered;
+  color: white;
+  border: 17px solid orangered;
+  border-radius: 25px;
+}
+.box2 {
+  color: white;
+  background-color: transparent;
+  border: 1px solid white;
+  border-radius: 25px;
+  padding: 10px;
+  width: 88px;
+}
